@@ -13,7 +13,7 @@
       institution: The University of Queensland, Australia
       year: 2023-2026
       description:
-        - Expected completion&#58; October 2026
+        - Degree awarded&#58; 1 December 2026
         - Thesis topic&#58; Extreme Analytics
         - Supervisors&#58; Maxime Cordeil, Jarrod Knibbe, Gianluca Demartini, and Stephen Viller
         - title: Scholarships&#58;
@@ -37,9 +37,9 @@
 - title: Employment
   type: time_table
   contents:
-    - title: Incoming Postdoctoral Researcher
+    - title: Postdoctoral Researcher
       institution: Inria AVIZ group, France
-      year: Nov 2026-
+      year: Nov 2026-present
       description:
         - Advanced situated visualisations for sports videos
         - Working with Petra Isenberg and Romain Vuillemot
@@ -52,7 +52,7 @@
       year: 2026
       description:
         - A Fitts' law study of direct virtual touch while standing and running at different speeds, using precise motion tracking to examine selection performance in XR.
-        - '<a href="https://doi.org/10.1109/TVCG.2026.3722681">DOI</a> | <a href="https://youtu.be/77m8X5KWwN4">Video</a>'
+        - '<a href="/assets/pdf/TVCG_2026_Fitts_Law_for_Runners.pdf">PDF</a> | <a href="https://doi.org/10.1109/TVCG.2026.3722681">DOI</a> | <a href="https://youtu.be/77m8X5KWwN4">Video</a>'
 
     - title: First-Person Visualization for Sports and Physical Activities&#58; Challenges and Opportunities
       institution: Accepted to IEEE Computer Graphics and Applications

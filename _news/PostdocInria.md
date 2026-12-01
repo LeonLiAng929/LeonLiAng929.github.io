@@ -6,4 +6,4 @@ inline: true
 related_posts: false
 ---
 
-I will commence as a Postdoctoral Researcher with the Inria AVIZ group in November 2026, working with Dr Petra Isenberg and A/Prof Romain Vuillemot. My work will explore advanced situated visualisations for sports videos.
+I will commence as a Postdoctoral Researcher with the Inria AVIZ group in November 2026, working with Dr [Petra Isenberg](https://petra.isenberg.cc/wiki/pmwiki.php?n=Main.HomePage) and A/Prof [Romain Vuillemot](https://romain.vuillemot.net/). My work will explore advanced situated visualisations for sports videos.
